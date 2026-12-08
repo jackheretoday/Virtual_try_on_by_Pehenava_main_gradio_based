@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+.venv_arm311/
+.venv_x86/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Gradio runtime cache
+.gradio/
+
+# macOS metadata
+.DS_Store

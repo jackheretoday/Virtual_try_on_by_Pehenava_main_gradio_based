@@ -1,0 +1,7 @@
+opencv-python>=4.7
+mediapipe==0.10.21
+numpy>=1.23,<2
+gradio>=5.0,<6
+streamlit==1.26.0
+streamlit-webrtc==0.45.0
+av>=10.0,<15
